@@ -32,10 +32,10 @@ datadict = sorted(
     reverse=True,
 )
 res = datadict[0][0] * datadict[1][0] * datadict[2][0]
-print("Part one: ", str(res))
+print("Part one: ", res)
 print()
 # ----------------------------------------------------------------------------------------------------------------------
 # Part 2
 res = datadict[-1][0] * datadict[-2][0] * datadict[-3][0]
-print("Part two: ", str(res))
+print("Part two: ", res)
 print()
